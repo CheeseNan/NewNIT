@@ -1,0 +1,23 @@
+# Unity specific
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+Obj/
+UserSettings/
+Assets/AssetStoreTools*
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vscode/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
